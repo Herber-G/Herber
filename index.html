@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Arcadia Games</title>
+
+    <!-- Fuente cyberpunk/rockera -->
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@700&family=Roboto+Mono:wght@400;700&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+
+    <style>
+        /* ===== Tipografía y cuerpo ===== */
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: 'Roboto Mono', monospace;
+            background: linear-gradient(to bottom, #0f0c29, #302b63, #24243e);
+            color: #ffffff;
+        }
+
+        /* ===== Navegación ===== */
+        nav {
+            background-color: rgba(0, 0, 0, 0.7);
+            padding: 15px 30px;
+            display: flex;
+            justify-content: center;
+            font-weight: bold;
+            border-bottom: 3px solid #f1c40f;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.5);
+        }
+
+        nav a {
+            color: #f1c40f;
+            text-decoration: none;
+            padding: 5px 10px;
+            margin: 0 10px;
+            position: relative;
+            transition: 0.3s;
+        }
+
+        nav a::after {
+            content: '';
+            display: block;
+            height: 3px;
+            background: #f1c40f;
+            transition: width 0.3s;
+            width: 0;
+            position: absolute;
+            bottom: 0;
+            left: 0;
+        }
+
+        nav a:hover::after {
+            width: 100%;
+        }
+
+        nav a:hover {
+            color: #ffffff;
+        }
+
+        /* ===== Header con título cyberpunk ===== */
+        header {
+            text-align: center;
+            padding: 100px 20px 80px;
+            background: url('https://images.unsplash.com/photo-1557682250-5709e69ec5d5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=MnwxMTc3M3wwfDF8c2VhcmNofDF8fGdyZWVrJTIwYXJjaGl0ZWN0dXJlJTIwZnV0dXJpc3RpY3xlbnwwfHx8fDE2ODYyODI2MzA&ixlib=rb-4.0.3&q=80&w=1080') no-repeat center center/cover;
+            border-bottom: 5px solid #f1c40f;
+        }
+
+        /* ===== Título estilo cyberpunk ===== */
+        header h1 {
+            font-family: 'Orbitron', sans-serif;
+            font-size: 80px;
+            color: #00ffff;
+            text-transform: uppercase;
+            letter-spacing: 5px;
+
+            /* efecto neón */
+            text-shadow:
+                0 0 5px #00ffff,
+                0 0 10px #00ffff,
+                0 0 20px #00ffff,
+                0 0 40px #0ff,
+                0 0 80px #0ff;
+            
+            animation: neonFlicker 1.5s infinite alternate;
+            margin: 0;
+        }
+
+        header p {
+            font-family: 'Playfair Display', serif;
+            font-size: 24px;
+            margin-top: 20px;
+            color: #f1c40f;
+            text-shadow: 1px 1px 3px #000;
+        }
+
+        @keyframes neonFlicker {
+            0% { text-shadow: 0 0 5px #00ffff, 0 0 10px #00ffff, 0 0 20px #00ffff, 0 0 40px #0ff, 0 0 80px #0ff; }
+            50% { text-shadow: 0 0 3px #00ffff, 0 0 7px #00ffff, 0 0 15px #00ffff, 0 0 30px #0ff, 0 0 60px #0ff; }
+            100% { text-shadow: 0 0 5px #00ffff, 0 0 10px #00ffff, 0 0 20px #00ffff, 0 0 40px #0ff, 0 0 80px #0ff; }
+        }
+
+        /* ===== Contenedor de contenido ===== */
+        section {
+            padding: 60px 20px;
+            max-width: 900px;
+            margin: auto;
+            background: rgba(255, 255, 255, 0.05);
+            border-left: 5px solid #f1c40f;
+            border-right: 5px solid #f1c40f;
+            margin-top: 40px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+            border-radius: 15px;
+        }
+
+        section p {
+            font-size: 18px;
+            line-height: 1.6;
+            text-align: justify;
+        }
+
+        /* ===== Footer ===== */
+        footer {
+            text-align: center;
+            padding: 20px;
+            background-color: rgba(0,0,0,0.7);
+            border-top: 3px solid #f1c40f;
+        }
+
+    </style>
+</head>
+<body>
+
+    <nav>
+       <a href="index.html">Inicio</a>
+        <a href="Nosotros.html">Nosotros</a>
+        <a href="Servicios.html">Servicios</a>
+        <a href="Contactos.html">Contactos</a>
+		<a href="Galeria.html">Galeria</a>
+<a href="Calculos.html">Calculos</a>
+    </nav>
+
+    <header id="inicio">
+        <h1>Arcadia Games</h1>
+        <p>Bienvenido a Arcadia Games, donde la imaginación se convierte en juego</p>
+    </header>
+
+    <section>
+        <p>
+            Bienvenido a Arcadia Games, una empresa dedicada al desarrollo de videojuegos innovadores y experiencias interactivas para jugadores de todo el mundo.
+        </p>
+
+        <p>
+            Nuestro equipo de desarrolladores, diseñadores y artistas trabaja con pasión para crear mundos digitales llenos de aventura, creatividad y diversión.
+        </p>
+
+        <p>
+            Creemos que los videojuegos son una forma de arte que permite contar historias, explorar ideas y conectar a las personas a través de experiencias únicas.
+        </p>
+    </section>
+
+    <footer>
+        <p>© 2026 Arcadia Games</p>
+    </footer>
+
+</body>
+</html>
